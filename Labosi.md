@@ -1,5 +1,6 @@
 # Kristijan Jagunec
 
+[Zadatak 1](https://wokwi.com/projects/426944403482266625)
 
 # Borna Pejnović
 [Zadatak 1](https://wokwi.com/projects/427024304566626305)
